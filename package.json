@@ -16,7 +16,7 @@
     "@r4ai/remark-callout": "^0.6.3",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "7.5.1",
+    "astro": "7.5.2",
     "astro-expressive-code": "^0.44.4",
     "dayjs": "^1.11.23",
     "rehype-autolink-headings": "^7.1.0",
